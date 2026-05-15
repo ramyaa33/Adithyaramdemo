@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #020812;
+  font-family: "Cinzel", serif;
+}
+
+/* SECTION */
+
+.testimonial-section {
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at top left, rgba(255, 196, 72, 0.06), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(255, 196, 72, 0.06), transparent 30%),
+    #030912;
+
+  position: relative;
+}
+
+/* TITLE */
+
+.section-title {
+  text-align: center;
+  color: #f5e6b0;
+  font-size: 36px;
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+}
+
+/* SLIDER */
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* TRACK */
+
+.slide-track {
+  display: flex;
+  width: calc(350px * 10);
+  animation: scroll 25s linear infinite;
+}
+
+/* CARD */
+
+.testimonial-card {
+  width: 320px;
+  min-height: 220px;
+
+  margin: 0 15px;
+  padding: 28px;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(5, 18, 35, 0.95),
+      rgba(8, 24, 45, 0.95)
+    );
+
+  border: 1px solid rgba(255, 215, 120, 0.15);
+
+  box-shadow:
+    0 0 25px rgba(0, 0, 0, 0.4),
+    inset 0 0 20px rgba(255, 215, 120, 0.03);
+
+  position: relative;
+
+  transition: 0.4s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(255, 215, 120, 0.4);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(255, 215, 120, 0.1);
+}
+
+/* QUOTE */
+
+.quote {
+  color: #d9aa4b;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+
+.testimonial-text {
+  color: #d9d9d9;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* CUSTOMER */
+
+.customer-info h4 {
+  color: #f5e6b0;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.customer-info span {
+  color: #999;
+  font-size: 14px;
+}
+
+/* STARS */
+
+.stars {
+  margin-top: 18px;
+  color: #d9aa4b;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+/* ANIMATION */
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(calc(-350px * 5));
+  }
+}
+
+/* PAUSE ON HOVER */
+
+.slider:hover .slide-track {
+  animation-play-state: paused;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 26px;
+  }
+
+  .testimonial-card {
+    width: 280px;
+    padding: 22px;
+  }
+
+  .slide-track {
+    width: calc(310px * 10);
+  }
+
+  @keyframes scroll {
+    100% {
+      transform: translateX(calc(-310px * 5));
+    }
+  }
+}
